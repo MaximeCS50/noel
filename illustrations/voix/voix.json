@@ -1,0 +1,510 @@
+{
+  "s_tou_jc": {
+    "f": "s_tou_jc.mp3?v=08a",
+    "d": 0.182
+  },
+  "s_tou_paul": {
+    "f": "s_tou_paul.mp3?v=08a",
+    "d": 0.163
+  },
+  "s_tou_julie": {
+    "f": "s_tou_julie.mp3?v=08a",
+    "d": 0.25
+  },
+  "s_tou_hortense": {
+    "f": "s_tou_hortense.mp3?v=08a",
+    "d": 0.237
+  },
+  "s_zan_jc": {
+    "f": "s_zan_jc.mp3?v=08a",
+    "d": 0.358
+  },
+  "s_zan_paul": {
+    "f": "s_zan_paul.mp3?v=08a",
+    "d": 0.339
+  },
+  "s_zan_julie": {
+    "f": "s_zan_julie.mp3?v=08a",
+    "d": 0.375
+  },
+  "s_zan_hortense": {
+    "f": "s_zan_hortense.mp3?v=08a",
+    "d": 0.35
+  },
+  "s_sang_jc": {
+    "f": "s_sang_jc.mp3?v=08a",
+    "d": 0.343
+  },
+  "s_sang_paul": {
+    "f": "s_sang_paul.mp3?v=08a",
+    "d": 0.37
+  },
+  "s_sang_julie": {
+    "f": "s_sang_julie.mp3?v=08a",
+    "d": 0.385
+  },
+  "s_sang_hortense": {
+    "f": "s_sang_hortense.mp3?v=08a",
+    "d": 0.325
+  },
+  "s_bleu_jc": {
+    "f": "s_bleu_jc.mp3?v=08a",
+    "d": 0.345
+  },
+  "s_bleu_paul": {
+    "f": "s_bleu_paul.mp3?v=08a",
+    "d": 0.338
+  },
+  "s_bleu_julie": {
+    "f": "s_bleu_julie.mp3?v=08a",
+    "d": 0.381
+  },
+  "s_bleu_hortense": {
+    "f": "s_bleu_hortense.mp3?v=08a",
+    "d": 0.38
+  },
+  "s_on_jc": {
+    "f": "s_on_jc.mp3?v=08a",
+    "d": 0.225
+  },
+  "s_on_paul": {
+    "f": "s_on_paul.mp3?v=08a",
+    "d": 0.205
+  },
+  "s_on_julie": {
+    "f": "s_on_julie.mp3?v=08a",
+    "d": 0.264
+  },
+  "s_on_hortense": {
+    "f": "s_on_hortense.mp3?v=08a",
+    "d": 0.292
+  },
+  "s_lache_jc": {
+    "f": "s_lache_jc.mp3?v=08a",
+    "d": 0.456
+  },
+  "s_lache_paul": {
+    "f": "s_lache_paul.mp3?v=08a",
+    "d": 0.422
+  },
+  "s_lache_julie": {
+    "f": "s_lache_julie.mp3?v=08a",
+    "d": 0.456
+  },
+  "s_lache_hortense": {
+    "f": "s_lache_hortense.mp3?v=08a",
+    "d": 0.427
+  },
+  "s_rien_jc": {
+    "f": "s_rien_jc.mp3?v=08a",
+    "d": 0.343
+  },
+  "s_rien_paul": {
+    "f": "s_rien_paul.mp3?v=08a",
+    "d": 0.36
+  },
+  "s_rien_julie": {
+    "f": "s_rien_julie.mp3?v=08a",
+    "d": 0.379
+  },
+  "s_rien_hortense": {
+    "f": "s_rien_hortense.mp3?v=08a",
+    "d": 0.382
+  },
+  "s_ji_jc": {
+    "f": "s_ji_jc.mp3?v=08a",
+    "d": 0.335
+  },
+  "s_ji_paul": {
+    "f": "s_ji_paul.mp3?v=08a",
+    "d": 0.391
+  },
+  "s_ji_julie": {
+    "f": "s_ji_julie.mp3?v=08a",
+    "d": 0.387
+  },
+  "s_ji_hortense": {
+    "f": "s_ji_hortense.mp3?v=08a",
+    "d": 0.382
+  },
+  "s_ce_jc": {
+    "f": "s_ce_jc.mp3?v=08a",
+    "d": 0.348
+  },
+  "s_ce_paul": {
+    "f": "s_ce_paul.mp3?v=08a",
+    "d": 0.356
+  },
+  "s_ce_julie": {
+    "f": "s_ce_julie.mp3?v=08a",
+    "d": 0.38
+  },
+  "s_ce_hortense": {
+    "f": "s_ce_hortense.mp3?v=08a",
+    "d": 0.357
+  },
+  "c_un": {
+    "f": "c_un.mp3?v=08a",
+    "d": 0.188
+  },
+  "c_deux": {
+    "f": "c_deux.mp3?v=08a",
+    "d": 0.309
+  },
+  "c_trois": {
+    "f": "c_trois.mp3?v=08a",
+    "d": 0.35
+  },
+  "c_quatre": {
+    "f": "c_quatre.mp3?v=08a",
+    "d": 0.413
+  },
+  "f_ouais_paul": {
+    "f": "f_ouais_paul.mp3?v=08a",
+    "d": 0.42
+  },
+  "f_ouais_julie": {
+    "f": "f_ouais_julie.mp3?v=08a",
+    "d": 0.685
+  },
+  "f_ouais_hortense": {
+    "f": "f_ouais_hortense.mp3?v=08a",
+    "d": 0.334
+  },
+  "f_allez_paul": {
+    "f": "f_allez_paul.mp3?v=08a",
+    "d": 0.697
+  },
+  "f_allez_julie": {
+    "f": "f_allez_julie.mp3?v=08a",
+    "d": 0.921
+  },
+  "f_allez_hortense": {
+    "f": "f_allez_hortense.mp3?v=08a",
+    "d": 0.768
+  },
+  "f_tchin_paul": {
+    "f": "f_tchin_paul.mp3?v=08b",
+    "d": 0.468
+  },
+  "f_tchin_julie": {
+    "f": "f_tchin_julie.mp3?v=08b",
+    "d": 0.675
+  },
+  "f_tchin_hortense": {
+    "f": "f_tchin_hortense.mp3?v=08b",
+    "d": 0.517
+  },
+  "f_he_paul": {
+    "f": "f_he_paul.mp3?v=08a",
+    "d": 0.204
+  },
+  "f_he_julie": {
+    "f": "f_he_julie.mp3?v=08a",
+    "d": 0.658
+  },
+  "f_he_hortense": {
+    "f": "f_he_hortense.mp3?v=08a",
+    "d": 0.377
+  },
+  "pcc_rouge": {
+    "f": "pcc_rouge.mp3?v=08a",
+    "d": 3.26
+  },
+  "pcc_calme": {
+    "f": "pcc_calme.mp3?v=08a",
+    "d": 3.153
+  },
+  "pcc_vert": {
+    "f": "pcc_vert.mp3?v=08a",
+    "d": 2.15
+  },
+  "pcc_bravo": {
+    "f": "pcc_bravo.mp3?v=08a",
+    "d": 1.519
+  },
+  "ann_republique": {
+    "f": "ann_republique.mp3?v=08a",
+    "d": 0.74
+  },
+  "ann_stmichel": {
+    "f": "ann_stmichel.mp3?v=08a",
+    "d": 1.698
+  },
+  "jc_salut": {
+    "f": "jc_salut.mp3?v=08a",
+    "d": 1.175
+  },
+  "ami_jaune": {
+    "f": "ami_jaune.mp3?v=08a",
+    "d": 2.482
+  },
+  "jc_allez": {
+    "f": "jc_allez.mp3?v=08a",
+    "d": 1.104
+  },
+  "ami_parfait": {
+    "f": "ami_parfait.mp3?v=08a",
+    "d": 2.313
+  },
+  "ami_fort": {
+    "f": "ami_fort.mp3?v=08a",
+    "d": 1.891
+  },
+  "ami_clair": {
+    "f": "ami_clair.mp3?v=08a",
+    "d": 1.451
+  },
+  "ami_deborde": {
+    "f": "ami_deborde.mp3?v=08a",
+    "d": 1.485
+  },
+  "ami_tchin": {
+    "f": "ami_tchin.mp3?v=08b",
+    "d": 1.417
+  },
+  "jc_ahh": {
+    "f": "jc_ahh.mp3?v=08a",
+    "d": 1.342
+  },
+  "patron_glacons": {
+    "f": "patron_glacons.mp3?v=08a",
+    "d": 1.83
+  },
+  "ami_glacons": {
+    "f": "ami_glacons.mp3?v=08a",
+    "d": 1.464
+  },
+  "patron_poire": {
+    "f": "patron_poire.mp3?v=08a",
+    "d": 2.536
+  },
+  "patron_oups": {
+    "f": "patron_oups.mp3?v=08a",
+    "d": 2.122
+  },
+  "patron_derniere": {
+    "f": "patron_derniere.mp3?v=08a",
+    "d": 1.993
+  },
+  "ami_culsec": {
+    "f": "ami_culsec.mp3?v=08a",
+    "d": 1.352
+  },
+  "jc_wouh": {
+    "f": "jc_wouh.mp3?v=08a",
+    "d": 2.266
+  },
+  "ami_foule": {
+    "f": "ami_foule.mp3?v=08a",
+    "d": 1.79
+  },
+  "jc_jarrive": {
+    "f": "jc_jarrive.mp3?v=08a",
+    "d": 1.674
+  },
+  "jc_pardon": {
+    "f": "jc_pardon.mp3?v=08a",
+    "d": 1.403
+  },
+  "jc_laissez": {
+    "f": "jc_laissez.mp3?v=08a",
+    "d": 0.827
+  },
+  "f_vasy": {
+    "f": "f_vasy.mp3?v=08a",
+    "d": 0.949
+  },
+  "f_meilleur": {
+    "f": "f_meilleur.mp3?v=08a",
+    "d": 1.419
+  },
+  "jc_micro": {
+    "f": "jc_micro.mp3?v=08a",
+    "d": 1.692
+  },
+  "jc_repetez": {
+    "f": "jc_repetez.mp3?v=08a",
+    "d": 1.314
+  },
+  "jc_plusfort": {
+    "f": "jc_plusfort.mp3?v=08a",
+    "d": 0.785
+  },
+  "ami_pourjc": {
+    "f": "ami_pourjc.mp3?v=08a",
+    "d": 1.695
+  },
+  "jc_pression": {
+    "f": "jc_pression.mp3?v=08a",
+    "d": 1.22
+  },
+  "jc_ohoh": {
+    "f": "jc_ohoh.mp3?v=08a",
+    "d": 0.298
+  },
+  "jc_metro": {
+    "f": "jc_metro.mp3?v=08a",
+    "d": 0.926
+  },
+  "crs_disperse": {
+    "f": "crs_disperse.mp3?v=08a",
+    "d": 2.047
+  },
+  "serveur_steak": {
+    "f": "serveur_steak.mp3?v=08a",
+    "d": 1.432
+  },
+  "jc_atable": {
+    "f": "jc_atable.mp3?v=08a",
+    "d": 1.531
+  },
+  "lila_coucou": {
+    "f": "lila_coucou.mp3?v=08a",
+    "d": 1.186
+  },
+  "lila_patate": {
+    "f": "lila_patate.mp3?v=08a",
+    "d": 2.279
+  },
+  "jc_touchepas": {
+    "f": "jc_touchepas.mp3?v=08a",
+    "d": 1.27
+  },
+  "lila_aie": {
+    "f": "lila_aie.mp3?v=08a",
+    "d": 0.656
+  },
+  "lila_radin": {
+    "f": "lila_radin.mp3?v=08a",
+    "d": 0.681
+  },
+  "lila_une": {
+    "f": "lila_une.mp3?v=08a",
+    "d": 1.229
+  },
+  "lila_pasdrole": {
+    "f": "lila_pasdrole.mp3?v=08a",
+    "d": 0.845
+  },
+  "lila_mechant": {
+    "f": "lila_mechant.mp3?v=08a",
+    "d": 0.678
+  },
+  "lila_miam": {
+    "f": "lila_miam.mp3?v=08a",
+    "d": 0.677
+  },
+  "lila_bonnes": {
+    "f": "lila_bonnes.mp3?v=08a",
+    "d": 0.594
+  },
+  "lila_merci": {
+    "f": "lila_merci.mp3?v=08a",
+    "d": 1.098
+  },
+  "lila_juste": {
+    "f": "lila_juste.mp3?v=08a",
+    "d": 0.895
+  },
+  "lila_hop": {
+    "f": "lila_hop.mp3?v=08a",
+    "d": 0.807
+  },
+  "lila_gouter": {
+    "f": "lila_gouter.mp3?v=08a",
+    "d": 0.633
+  },
+  "lila_idee": {
+    "f": "lila_idee.mp3?v=08a",
+    "d": 1.356
+  },
+  "lila_notredame": {
+    "f": "lila_notredame.mp3?v=08a",
+    "d": 2.496
+  },
+  "lila_hihi": {
+    "f": "lila_hihi.mp3?v=08a",
+    "d": 0.681
+  },
+  "lila_facile": {
+    "f": "lila_facile.mp3?v=08a",
+    "d": 1.212
+  },
+  "lila_tropfort": {
+    "f": "lila_tropfort.mp3?v=08a",
+    "d": 1.567
+  },
+  "lila_grosse": {
+    "f": "lila_grosse.mp3?v=08a",
+    "d": 2.237
+  },
+  "lila_amoi": {
+    "f": "lila_amoi.mp3?v=08a",
+    "d": 0.851
+  },
+  "lila_moitie": {
+    "f": "lila_moitie.mp3?v=08a",
+    "d": 1.671
+  },
+  "max_faim": {
+    "f": "max_faim.mp3?v=08a",
+    "d": 1.7
+  },
+  "max_fils": {
+    "f": "max_fils.mp3?v=08a",
+    "d": 1.54
+  },
+  "max_radin": {
+    "f": "max_radin.mp3?v=08a",
+    "d": 1.068
+  },
+  "max_une": {
+    "f": "max_une.mp3?v=08a",
+    "d": 1.239
+  },
+  "max_miam": {
+    "f": "max_miam.mp3?v=08a",
+    "d": 0.529
+  },
+  "max_merci": {
+    "f": "max_merci.mp3?v=08a",
+    "d": 0.853
+  },
+  "nen_rire": {
+    "f": "nen_rire.mp3?v=08a",
+    "d": 0.446
+  },
+  "jc_jamais": {
+    "f": "jc_jamais.mp3?v=08a",
+    "d": 0.609
+  },
+  "jc_grosbout": {
+    "f": "jc_grosbout.mp3?v=08a",
+    "d": 1.081
+  },
+  "jc_daccord": {
+    "f": "jc_daccord.mp3?v=08a",
+    "d": 1.262
+  },
+  "lila_mercifrites": {
+    "f": "lila_mercifrites.mp3?v=08a",
+    "d": 1.754
+  },
+  "jc_patate": {
+    "f": "jc_patate.mp3?v=08a",
+    "d": 1.432
+  },
+  "nen_regardez": {
+    "f": "nen_regardez.mp3?v=08a",
+    "d": 1.178
+  },
+  "max_direction": {
+    "f": "max_direction.mp3?v=08a",
+    "d": 1.225
+  },
+  "ann_orleans": {
+    "f": "ann_orleans.mp3?v=08a",
+    "d": 0.875
+  }
+}

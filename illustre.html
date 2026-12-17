@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta name="robots" content="noindex, nofollow">
+  <meta charset="UTF-8">
+  <!-- Adapte la page à l'écran du téléphone et empêche le zoom avec les doigts -->
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="theme-color" content="#2a1a3a">
+  <title>Sur les pas de JC</title>
+  <!-- Aperçu quand le lien est envoyé par message, et petite icône d'onglet (Claude) -->
+  <meta name="description" content="Un petit jeu de Noël, de l'Auvergne à Paris… et retour.">
+  <meta property="og:title" content="Sur les pas de JC 🎄">
+  <meta property="og:description" content="Un petit jeu de Noël, de l'Auvergne à Paris… et retour.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8E%84%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="auvergne/cour.css">
+  <link rel="stylesheet" href="auvergne/maternite.css">
+</head>
+<body>
+  <!-- La "boîte" du jeu : chaque écran (scène) est dessiné dans #scene -->
+  <main id="jeu">
+    <section id="scene"></section>
+
+    <!-- Rideau de transition : un cercle qui se ferme puis se rouvre entre deux scènes -->
+    <div id="rideau"></div>
+
+    <!-- Panneau « prochaine étape » qui glisse en haut de l'écran -->
+    <div id="panneau"><span class="point"></span><span id="panneau-texte"></span></div>
+
+    <!-- Petite main qui montre le geste, seulement si le joueur hésite -->
+    <div id="aide"><div class="main-aide"><svg viewBox="0 0 30 34" aria-hidden="true"><path d="M11 18V6.5a2.5 2.5 0 0 1 5 0V15m0-1.5a2.5 2.5 0 0 1 5 0V16m0-1a2.5 2.5 0 0 1 5 0v6.5C26 28 22 32 16.5 32h-1c-3.6 0-6.2-1.7-7.8-4.6L4.3 21a2.3 2.3 0 0 1 3.9-2.4L11 22" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div id="aide-texte"></div></div>
+  </main>
+
+  <template id="carte-noel">
+    <style>
+      .carte-jc {
+        position:absolute; inset:0; display:grid; place-items:center;
+        color:#181a33; text-align:center; isolation:isolate;
+        background:radial-gradient(ellipse at bottom,#35516d,#181a33 82%);
+      }
+      .carte-jc::before,.carte-jc::after {
+        content:""; position:absolute; inset:-130px 0 0; z-index:-1;
+        background:radial-gradient(circle,#fff9 1.5px,transparent 2px) 0 0/79px 125px,
+                   radial-gradient(circle,#fff7 1px,transparent 1.6px) 31px 49px/113px 125px;
+        animation:neige-jc 8s linear infinite;
+      }
+      .carte-jc::after { opacity:.5; left:23px; animation-duration:13s }
+      .carte-jc article {
+        width:86%; box-sizing:border-box; padding: min(5dvh,38px) 4%;
+        border-radius:17px; background:#fff8e9; box-shadow:0 15px 40px #080c2355;
+        outline:1px dashed #c99366; outline-offset:-9px;
+        font:500 min(4.7vw,2.65dvh,20px)/1.45 "DM Sans",sans-serif;
+      }
+      .carte-jc article > * { margin:0; animation:mot-jc .55s ease-out backwards }
+      .carte-jc h1 { font:800 1.48em Sora,sans-serif }
+      .carte-jc p { padding-top:1em }
+      .carte-jc article > :nth-child(2) { animation-delay:.55s }
+      .carte-jc article > :nth-child(3) { animation-delay:1.55s }
+      .carte-jc article > :nth-child(4) { animation-delay:2.7s; font-weight:800; color:#b53f31; font-size:1.14em }
+      .carte-jc article > :nth-child(5) { animation-delay:3s; font:italic 1.3em Georgia,serif; padding:.2em 0 1em }
+      .carte-jc article > button {
+        animation-delay:3.4s; background:#181a33; color:white; cursor:pointer;
+        font:700 .88em Sora,sans-serif; padding:.95em 1.35em; border:none; border-radius:40px;
+      }
+      .carte-jc button::after { content:"  ›"; color:#ff967d }
+      .carte-jc.lisible article > * { animation:none }
+      @keyframes neige-jc { to { transform:translateY(125px) } }
+      @keyframes mot-jc { from { opacity:0; transform:translateY(8px) } }
+      @media (prefers-reduced-motion:reduce) {
+        .carte-jc::before,.carte-jc::after,.carte-jc article > * { animation:none }
+      }
+    </style>
+    <div class="carte-jc">
+      <article>
+        <h1>Bonjour Papa,</h1>
+        <p>Chaque année pour Noël,<br>tu me demandes un dessin.</p>
+        <p>Cette année, j’ai décidé de faire mieux…<br>Un petit jeu pour ton super Noël&nbsp;!</p>
+        <p>Joyeux Noël Papa&nbsp;!</p>
+        <p>Maxime</p>
+        <button type="button">Appuie pour commencer</button>
+      </article>
+    </div>
+  </template>
+  <script src="auvergne/prairie.js"></script>
+  <img hidden id="nenette-jeune" src="auvergne/nenette-jeune.png" fetchpriority="low" alt="">
+  <script src="auvergne/nenette.js"></script>
+  <script src="illustrations/route.js"></script>
+  <script src="illustrations/sons.js"></script>
+  <script src="illustrations/sons-plus.js"></script>
+  <script src="illustrations/voix.js"></script>
+  <script src="auvergne/rocky.js"></script>
+  <script src="auvergne/maxime.js"></script>
+  <script src="illustrations/art.js"></script>
+  <script src="illustrations/maternite.js"></script>
+  <script src="illustrations/suite.js"></script>
+  <script src="illustrations/paris.js"></script>
+  <script src="illustrations/noel.js"></script>
+  <!-- Chapitre République → Saint-Michel (Claude) -->
+  <script src="illustrations/figurants.js"></script>
+  <script src="illustrations/guide.js"></script>
+  <script src="illustrations/cabine.js"></script>
+  <script src="illustrations/republique-commun.js"></script>
+  <script src="illustrations/terrasse.js"></script>
+  <script src="illustrations/cortege.js"></script>
+  <script src="illustrations/estrade.js"></script>
+  <script src="illustrations/republique.js"></script>
+  <script src="illustrations/restaurant.js"></script>
+  <script src="auvergne/cour.js"></script>
+  <script src="jeu.js"></script>
+</body>
+</html>
