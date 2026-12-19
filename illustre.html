@@ -16,6 +16,7 @@
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="auvergne/cour.css">
   <link rel="stylesheet" href="auvergne/maternite.css">
+  <link rel="preload" as="image" href="carte-train.png">
 </head>
 <body>
   <!-- La "boîte" du jeu : chaque écran (scène) est dessiné dans #scene -->
@@ -34,42 +35,38 @@
 
   <template id="carte-noel">
     <style>
-      .carte-jc {
-        position:absolute; inset:0; display:grid; place-items:center;
-        color:#181a33; text-align:center; isolation:isolate;
-        background:radial-gradient(ellipse at bottom,#35516d,#181a33 82%);
-      }
-      .carte-jc::before,.carte-jc::after {
-        content:""; position:absolute; inset:-130px 0 0; z-index:-1;
-        background:radial-gradient(circle,#fff9 1.5px,transparent 2px) 0 0/79px 125px,
-                   radial-gradient(circle,#fff7 1px,transparent 1.6px) 31px 49px/113px 125px;
-        animation:neige-jc 8s linear infinite;
-      }
-      .carte-jc::after { opacity:.5; left:23px; animation-duration:13s }
+      .carte-jc {position:absolute;inset:0;display:grid;place-items:center;overflow:hidden;background:#faeddd}
       .carte-jc article {
-        width:86%; box-sizing:border-box; padding: min(5dvh,38px) 4%;
-        border-radius:17px; background:#fff8e9; box-shadow:0 15px 40px #080c2355;
-        outline:1px dashed #c99366; outline-offset:-9px;
-        font:500 min(4.7vw,2.65dvh,20px)/1.45 "DM Sans",sans-serif;
+        position:relative;width:min(100%,56dvh);height:min(100dvh,218vw,1046px);
+        background:#faeddd;
       }
-      .carte-jc article > * { margin:0; animation:mot-jc .55s ease-out backwards }
-      .carte-jc h1 { font:800 1.48em Sora,sans-serif }
-      .carte-jc p { padding-top:1em }
-      .carte-jc article > :nth-child(2) { animation-delay:.55s }
-      .carte-jc article > :nth-child(3) { animation-delay:1.55s }
-      .carte-jc article > :nth-child(4) { animation-delay:2.7s; font-weight:800; color:#b53f31; font-size:1.14em }
-      .carte-jc article > :nth-child(5) { animation-delay:3s; font:italic 1.3em Georgia,serif; padding:.2em 0 1em }
-      .carte-jc article > button {
-        animation-delay:3.4s; background:#181a33; color:white; cursor:pointer;
-        font:700 .88em Sora,sans-serif; padding:.95em 1.35em; border:none; border-radius:40px;
+      .carte-jc article::after {
+        content:"";position:absolute;inset:90% 0 0;
+        background:url("carte-train.png") center bottom / 100% 1000% no-repeat;
       }
-      .carte-jc button::after { content:"  ›"; color:#ff967d }
-      .carte-jc.lisible article > * { animation:none }
-      @keyframes neige-jc { to { transform:translateY(125px) } }
-      @keyframes mot-jc { from { opacity:0; transform:translateY(8px) } }
-      @media (prefers-reduced-motion:reduce) {
-        .carte-jc::before,.carte-jc::after,.carte-jc article > * { animation:none }
+      /* Chaque partie conserve son vrai texte pour la lecture vocale.
+         Le fond reprend le lettrage et la signature de la maquette choisie. */
+      .carte-jc article::before,.carte-jc article>* {
+        position:absolute;inset:0 0 auto;width:100%;margin:0;padding:0;border:none;
+        background:transparent url("carte-train.png") center var(--pos) / 100% var(--zoom) no-repeat;
+        color:transparent;font-size:0;
       }
+      .carte-jc article::before {content:"";height:19%;--pos:0%;--zoom:526.3158%}
+      .carte-jc article>* {animation:lettre .48s ease-out backwards}
+      .carte-jc h1 {top:19%;height:13%;--pos:21.8391%;--zoom:769.2308%}
+      .carte-jc p:nth-child(2){top:32%;height:10%;--pos:35.5556%;--zoom:1000%;animation-delay:.55s}
+      .carte-jc p:nth-child(3){top:42%;height:15%;--pos:49.4118%;--zoom:666.6667%;animation-delay:1.55s}
+      .carte-jc p:nth-child(4){top:57%;height:9%;--pos:62.6374%;--zoom:1111.1111%;animation-delay:2.7s}
+      .carte-jc p:nth-child(5){top:66%;height:10%;--pos:73.3333%;--zoom:1000%;animation-delay:3s}
+      .carte-jc article>button {
+        top:76%;height:14%;--pos:88.3721%;--zoom:714.2857%;animation-delay:3.4s;
+        cursor:pointer;appearance:none;transition:transform .12s;transform-origin:50% 63%;
+      }
+      .carte-jc button:active {transform:scale(.97)}
+      .carte-jc button:focus-visible {outline:3px solid #751e14;outline-offset:-4px}
+      .carte-jc.lisible article>* {animation:none}
+      @keyframes lettre {from {opacity:0}}
+      @media(prefers-reduced-motion:reduce){.carte-jc article>*{animation:none;transition:none}}
     </style>
     <div class="carte-jc">
       <article>
